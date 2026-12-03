@@ -1,0 +1,2 @@
+-- zenith-hub — minimal Lua helper module
+-- Author: @synth-wave7
